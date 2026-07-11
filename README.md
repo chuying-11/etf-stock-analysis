@@ -3,6 +3,8 @@
 比較台灣四檔不同類型投資標的（市值型 ETF、高股息 ETF、半導體產業個股）的風險與報酬特性，涵蓋資料取得、清理、統計分析、視覺化到互動式儀表板的完整流程。
 
 ## Tableau Dashboard
+互動式儀表板展示四檔標的之風險報酬比較、累積報酬與回撤分析。
+![ETF Risk-Return Dashboard](https://github.com/user-attachments/assets/5d2a6c95-88bc-453b-98a8-83ef3855481d)
 [View Interactive Dashboard](https://public.tableau.com/views/ETF_vs_Stock_Dashboard/sheet3)
 
 ## 專案目標
